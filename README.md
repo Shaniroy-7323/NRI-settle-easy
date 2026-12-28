@@ -55,7 +55,8 @@ This project made in group with 18 member and 1 group leader
  Group leader : Kusumanjali
  
  team member:  Shani 
+ 
  Task: Containerise the application using Docker compose and Dockerfile. ( I write Docker file and compose file as well and run it successfully )
 
-Team leader repo link:
+Team leader repo link: https://github.com/Kusumanjali-29/NRI-settle-easy.git
  
