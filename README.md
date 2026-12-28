@@ -15,7 +15,7 @@ Vite builds the React frontend with Node.js 24. Uvicorn runs FastAPI on Python 3
 
 Deleting a user cascades to their plan and its tasks. Resources are independent.
 
-## Run locally with Docker Compose
+## Run locally with Docker Compose ( My Contribution)
 
 **Live Docker startup has not yet been verified.** Use a running Docker Engine with Compose v2 or Docker Desktop with Linux containers. Leave host ports 8000 and 5432 free.
 
@@ -47,3 +47,15 @@ The seed loader inserts missing category and title pairs. It leaves existing row
 ## Shut down
 
 Run `docker compose stop` to stop the containers temporarily or `docker compose down` to remove the containers and network. Both preserve the PostgreSQL volume.
+
+## Contribution
+
+This project made in group with 18 member and 1 group leader
+
+ Group leader : Kusumanjali
+ 
+ team member:  Shani 
+ Task: Containerise the application using Docker compose and Dockerfile. ( I write Docker file and compose file as well and run it successfully )
+
+Team leader repo link:
+ 
